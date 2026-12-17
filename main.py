@@ -291,10 +291,11 @@ def draw():
 
     # --- the cat ---
     # tail curling around the right side onto the keys
-    tail = [(672, 742), (820, 806), (908, 908), (838, 972), (692, 962)]
+    # routed low, under the ENTER label, so the label stays readable
+    tail = [(672, 742), (716, 806), (884, 942), (838, 972), (692, 962)]
     c.polyline(tail, 60, INK)
     c.polyline(tail, 46, ORANGE)
-    for p in [(814, 804), (898, 900), (830, 962)]:
+    for p in [(800, 878), (872, 936), (830, 962)]:
         c.ellipse(p[0], p[1], 24, 24, STRIPE)
     c.ellipse(686, 960, 28, 24, CREAM)
 
